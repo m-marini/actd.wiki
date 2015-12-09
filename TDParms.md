@@ -41,7 +41,7 @@ See [Sutton,Barto, 1998](https://webdocs.cs.ualberta.ca/~sutton/book/ebook/node7
 
 ## Eta
 
-The eta is the learing rate parameter.
+The eta is the learning rate parameter.
 It controls the speed of gradient desent alghrithm to change the synapse weights of neural network.
 Eta must be positive.
 
