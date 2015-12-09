@@ -13,6 +13,8 @@ The control of parameter is not applied to the offset synapses allowing the algo
 
 Any value between 0 and 1 blends the constrain from free changes of weights to all zeros weights.
 
+See [wekipedia](https://en.wikipedia.org/wiki/Regularization_%28mathematics%29)
+
 
 ## Beta
 
@@ -23,7 +25,7 @@ See [Sutton,Barto, 1998](https://webdocs.cs.ualberta.ca/~sutton/book/ebook/node6
 
 ## Gamma
 
-The gamma is the discont rate parametr. It controls how the future rewards are worth in the present step.
+The gamma is the discount rate parameter. It controls how the future rewards are worth in the present step.
 
 See [Sutton,Barto, 1998](https://webdocs.cs.ualberta.ca/~sutton/book/ebook/node30.html)
 
@@ -42,7 +44,7 @@ See [Sutton,Barto, 1998](https://webdocs.cs.ualberta.ca/~sutton/book/ebook/node7
 ## Eta
 
 The eta is the learning rate parameter.
-It controls the speed of gradient desent alghrithm to change the synapse weights of neural network.
+It controls the speed of gradient descent algorithm to change the synapse weights of neural network.
 Eta must be positive.
 
 See [wikipedia](https://en.wikipedia.org/wiki/Stochastic_gradient_descent), [Sutton,Barto, 1998](https://webdocs.cs.ualberta.ca/~sutton/book/ebook/node87.html)
