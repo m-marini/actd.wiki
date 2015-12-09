@@ -86,7 +86,7 @@ It can be created with
 		10)
 
 
-To have the explanations of parameters see ...
+To have the explanations of parameters see [TDParms]
 
 
 ## Creating the initial environment
