@@ -32,7 +32,8 @@ See [Sutton,Barto, 1998](https://webdocs.cs.ualberta.ca/~sutton/book/ebook/node3
 
 The lambda is the averaging parameter of n-step backups.
 It controls how the backups is done towards the returns or in other word how the present reinforcement are affected by future rewards.
-Any value between o to 1 modulates the behavior from a TD(0) algorithm where only the present reward affects the learning
+
+Any value between 0 to 1 modulates the behavior from a TD(0) algorithm where only the present reward affects the learning
 to TD(1) or Monte Carlo method where all the future rewards affect the present learning
 
 See [Sutton,Barto, 1998](https://webdocs.cs.ualberta.ca/~sutton/book/ebook/node74.html)
