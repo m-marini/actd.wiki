@@ -3,7 +3,7 @@
 The TDAgent implements the temporal difference of reinforcement learning algorithms with the actor/critic
 The critic and actor components are implemented by two artificial neural network NLR (Non linear regression) with eligibility trace.
 
-Each network receives the signals from of the status of environment sas a status feature vector,
+Each network receives the signals from of the status of environment as a status feature vector,
 
 The actor network computes the preference value for each action for the input status.
 The preference determine the probability of selection of each action with the [Gibbs softmax algorithm](https://webdocs.cs.ualberta.ca/~sutton/book/ebook/node66.html).
@@ -26,7 +26,7 @@ The constructor parameters are:
 
 ## Parms
 
-The `parms` are the algorithm parameters. see [TDPArms](TDParms)
+The `parms` are the algorithm parameters. see [TDParms](TDParms)
 
 
 ## Sigma
