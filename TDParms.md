@@ -34,6 +34,7 @@ See [Sutton,Barto, 1998](https://webdocs.cs.ualberta.ca/~sutton/book/ebook/node3
 
 The `epsilon` is the probability of choosing a random action during action selection.
 It implements the epsilon-greedy policy over the Gibbs softmax algorithm.
+
 See [Sutton,Barto, 1998](https://webdocs.cs.ualberta.ca/~sutton/book/ebook/node16.html)
 
 
