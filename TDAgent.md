@@ -16,7 +16,6 @@ A factory object allows you to create agents:
 
 	val agent = TDAgent(
     	parms = parms,
-    	sigma = 1.0,
     	statusSize = 10,
     	actionCount = 4,
     	10)
@@ -27,12 +26,6 @@ The constructor parameters are:
 ## Parms
 
 The `parms` are the algorithm parameters. see [TDParms](TDParms)
-
-
-## Sigma
-
-The `sigma` parameter controls the initial weight randomization.
-The weights are randomly initialized using a normal distribution with zero average and `sigma` standard deviation.
 
 
 ## Status size
